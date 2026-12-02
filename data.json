@@ -1,16 +1,16 @@
 {
-  "aggiornato": "2026-12-01T10:49:14+00:00",
-  "price": 61218.0,
-  "mvrvZ": 0.2184,
-  "puell": 0.7923,
-  "sopr": 0.9841,
-  "reserveRisk": 0.0004404804,
-  "sthMvrv": 0.8264,
-  "lthMvrv": 1.2409,
-  "sthLthGap": 0.4145,
+  "aggiornato": "2026-12-02T12:25:41+00:00",
+  "price": 60060.0,
+  "mvrvZ": 0.2413,
+  "puell": 0.8792,
+  "sopr": 0.98,
+  "reserveRisk": 0.0004402149,
+  "sthMvrv": 0.8383,
+  "lthMvrv": 1.2555,
+  "sthLthGap": 0.4172,
   "soprSustained": true,
-  "zvwap": -1.6274,
+  "zvwap": -1.6142,
   "hashRibbonCapitulation": true,
   "hashRibbonCrossover": false,
-  "minerCost": 42990
+  "minerCost": 47390
 }
