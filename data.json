@@ -1,6 +1,6 @@
 {
-  "aggiornato": "2026-12-23T02:15:07+00:00",
-  "price": 46870.0,
+  "aggiornato": "2026-12-23T13:38:40+00:00",
+  "price": 46956.0,
   "mvrvZ": -0.206,
   "puell": 0.5977,
   "sopr": 0.8774,
@@ -9,7 +9,7 @@
   "lthMvrv": 0.9378,
   "sthLthGap": 0.2003,
   "soprSustained": true,
-  "zvwap": -2.2027,
+  "zvwap": -2.2031,
   "hashRibbonCapitulation": true,
   "hashRibbonCrossover": false,
   "minerCost": 45359
